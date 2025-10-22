@@ -1,0 +1,33 @@
+body {
+    background-color: #f2f2f2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.flag {
+    width: 360px;
+    height: 240px;
+    border: 2px solid #000;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+.back_atas {
+    background-color: #000000; 
+    height: 33.33%;
+    width: 100%;
+}
+
+.back_tengah {
+    background-color: #DD0000; 
+    height: 33.33%;
+    width: 100%;
+}
+
+.back_bawah {
+    background-color: #FFCE00; 
+    height: 33.33%;
+    width: 100%;
+}

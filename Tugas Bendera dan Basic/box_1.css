@@ -1,0 +1,17 @@
+/* Flex terbagi menjadi 2 */
+/* Column 6 row */
+/* Mengatur alur menggunakan flex-direction */
+
+.bapak{
+    width: 100%;
+    height: 100%;
+    background-color: black;
+    display: flex;
+    color: white;
+    flex-direction: column;
+}
+.anak{
+    width: 110px;
+    height: 100px;
+    background-color: lightskyblue;
+}
